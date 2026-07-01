@@ -31,35 +31,35 @@ const cursor = document.querySelector('.cursor');
 const follower = document.querySelector('.cursor-follower');
 
 document.addEventListener('mousemove', (e) => {
-  gsap.to(cursor, { x: e.clientX, y: e.clientY, duration: 0.1 });
-  gsap.to(follower, { x: e.clientX, y: e.clientY, duration: 0.3 });
+  if (cursor) gsap.to(cursor, { x: e.clientX, y: e.clientY, duration: 0.1 });
+  if (follower) gsap.to(follower, { x: e.clientX, y: e.clientY, duration: 0.3 });
 });
 
 const interactiveElements = document.querySelectorAll('a, button, .service-card, .project-card, .glass-card, .skill-item');
 interactiveElements.forEach(el => {
   el.addEventListener('mouseenter', () => {
-    cursor.classList.add('hover');
-    gsap.to(follower, { scale: 1.5, opacity: 0.5, duration: 0.3 });
+    if (cursor) cursor.classList.add('hover');
+    if (follower) gsap.to(follower, { scale: 1.5, opacity: 0.5, duration: 0.3 });
   });
   el.addEventListener('mouseleave', () => {
-    cursor.classList.remove('hover');
-    gsap.to(follower, { scale: 1, opacity: 1, duration: 0.3 });
+    if (cursor) cursor.classList.remove('hover');
+    if (follower) gsap.to(follower, { scale: 1, opacity: 1, duration: 0.3 });
   });
 });
 
 // 3. Dark/Light Mode Toggle
 const themeToggle = document.getElementById('theme-toggle');
 const body = document.body;
-const icon = themeToggle.querySelector('i');
+const icon = themeToggle?.querySelector('i');
 
-themeToggle.addEventListener('click', () => {
+themeToggle?.addEventListener('click', () => {
   body.classList.toggle('dark-mode');
   if (body.classList.contains('dark-mode')) {
-    icon.classList.remove('bx-moon');
-    icon.classList.add('bx-sun');
+    icon?.classList.remove('bx-moon');
+    icon?.classList.add('bx-sun');
   } else {
-    icon.classList.remove('bx-sun');
-    icon.classList.add('bx-moon');
+    icon?.classList.remove('bx-sun');
+    icon?.classList.add('bx-moon');
   }
 });
 
@@ -93,9 +93,9 @@ VanillaTilt.init(document.querySelectorAll(".project-card"), {
 const navbar = document.querySelector('.navbar');
 window.addEventListener('scroll', () => {
   if (window.scrollY > 50) {
-    navbar.classList.add('scrolled');
+    navbar?.classList.add('scrolled');
   } else {
-    navbar.classList.remove('scrolled');
+    navbar?.classList.remove('scrolled');
   }
 });
 
@@ -155,13 +155,14 @@ const chatbotWindow = document.getElementById('chatbot-window');
 const chatbotMessages = document.getElementById('chatbot-messages');
 const faqBtns = document.querySelectorAll('.faq-btn');
 
-chatbotToggle.addEventListener('click', () => {
-  chatbotWindow.classList.add('active');
-  chatbotToggle.querySelector('.notification-dot').style.display = 'none';
+chatbotToggle?.addEventListener('click', () => {
+  chatbotWindow?.classList.add('active');
+  const notificationDot = chatbotToggle.querySelector('.notification-dot');
+  if (notificationDot) notificationDot.style.display = 'none';
 });
 
-chatbotClose.addEventListener('click', () => {
-  chatbotWindow.classList.remove('active');
+chatbotClose?.addEventListener('click', () => {
+  chatbotWindow?.classList.remove('active');
 });
 
 faqBtns.forEach(btn => {
@@ -174,18 +175,18 @@ faqBtns.forEach(btn => {
     const userMsg = document.createElement('div');
     userMsg.className = 'message user-message';
     userMsg.innerText = question;
-    chatbotMessages.appendChild(userMsg);
+    chatbotMessages?.appendChild(userMsg);
     
     // Scroll to bottom
-    chatbotMessages.scrollTop = chatbotMessages.scrollHeight;
+    if (chatbotMessages) chatbotMessages.scrollTop = chatbotMessages.scrollHeight;
 
     // Simulate delay for bot answer
     setTimeout(() => {
       const botMsg = document.createElement('div');
       botMsg.className = 'message bot-message';
       botMsg.innerText = answer;
-      chatbotMessages.appendChild(botMsg);
-      chatbotMessages.scrollTop = chatbotMessages.scrollHeight;
+      chatbotMessages?.appendChild(botMsg);
+      if (chatbotMessages) chatbotMessages.scrollTop = chatbotMessages.scrollHeight;
     }, 600);
   });
 });
@@ -369,7 +370,7 @@ function setLanguage(lang) {
   if (chatWin) chatWin.setAttribute('dir', 'rtl');
   
   // Update lang toggle button text
-  langToggle.textContent = lang === 'ar' ? 'EN' : 'AR';
+  if (langToggle) langToggle.textContent = lang === 'ar' ? 'EN' : 'AR';
 
   // Re-initialize Typed.js with new strings
   if (typedInstance) {
@@ -384,7 +385,7 @@ function setLanguage(lang) {
   });
 }
 
-langToggle.addEventListener('click', () => {
+langToggle?.addEventListener('click', () => {
   const newLang = currentLang === 'en' ? 'ar' : 'en';
   setLanguage(newLang);
 });
@@ -397,4 +398,3 @@ typedInstance = new Typed('.typed-text', {
   backDelay: 2000,
   loop: true
 });
-
