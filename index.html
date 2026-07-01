@@ -1,0 +1,340 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Sarah El Banna | Full Stack Developer</title>
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <!-- Boxicons -->
+    <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+    <!-- Styles -->
+    <link rel="stylesheet" href="./src/style.css">
+  </head>
+  <body class="dark-mode">
+    <!-- Custom Cursor -->
+    <div class="cursor"></div>
+    <div class="cursor-follower"></div>
+
+    <!-- Loading Screen -->
+    <div class="loader">
+      <div class="loader-content">
+        <div class="logo">S.E.</div>
+        <div class="progress-bar">
+          <div class="progress"></div>
+        </div>
+        <div class="loading-text">Loading Experience...</div>
+      </div>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+      <div class="logo">Sarah.</div>
+      <ul class="nav-links">
+        <li><a href="#hero" class="active" data-lang-key="nav_home">Home</a></li>
+        <li><a href="#about" data-lang-key="nav_about">About</a></li>
+        <li><a href="#services" data-lang-key="nav_services">Services</a></li>
+        <li><a href="#skills" data-lang-key="nav_skills">Skills</a></li>
+        <li><a href="#projects" data-lang-key="nav_projects">Projects</a></li>
+      </ul>
+      <div class="nav-actions">
+        <button id="lang-toggle" class="icon-btn" style="font-weight: 600; font-size: 1.1rem; padding: 0 5px;" title="تغيير اللغة">AR</button>
+        <button id="theme-toggle" class="icon-btn"><i class='bx bx-sun'></i></button>
+        <a href="https://deltaitcenter.com/" target="_blank" class="btn-primary" data-lang-key="nav_hire">Hire Me</a>
+      </div>
+    </nav>
+
+    <!-- Main Content -->
+    <main>
+      <!-- Hero Section -->
+      <section id="hero" class="hero">
+        <div class="container">
+          <div class="hero-content">
+            <span class="greeting" data-lang-key="hero_greeting">Hello, I am</span>
+            <h1 class="name">Sarah El Banna</h1>
+            <h2 class="role"><span data-lang-key="hero_role_prefix">I am a </span><span class="typed-text"></span></h2>
+            <p class="description" data-lang-key="hero_desc">
+              "أقوم بتصميم وتطوير مواقع ويب وتطبيقات حديثة تجمع بين الأداء العالي، التصميم العصري، وتجربة المستخدم الممتازة."
+            </p>
+            <div class="hero-btns">
+              <a href="#projects" class="btn-primary" data-lang-key="hero_btn_projects">View Projects</a>
+              <a href="https://deltaitcenter.com/" target="_blank" class="btn-secondary" data-lang-key="hero_btn_hire">Hire Me <i class='bx bx-right-arrow-alt'></i></a>
+            </div>
+            <div class="social-links">
+              <a href="#" target="_blank"><i class='bx bxl-github'></i></a>
+              <a href="#" target="_blank"><i class='bx bxl-linkedin'></i></a>
+              <a href="#" target="_blank"><i class='bx bxl-twitter'></i></a>
+              <a href="https://www.facebook.com/SaraSElbanna?locale=ar_AR" target="_blank"><i class='bx bxl-facebook'></i></a>
+            </div>
+          </div>
+          <div class="hero-image-container">
+            <div class="blob-bg"></div>
+            <div class="profile-image-wrapper">
+              <img src="/profile.jpg" alt="Sarah El Banna" class="profile-image" />
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- About Section -->
+      <section id="about" class="about">
+        <div class="container">
+          <h2 class="section-title" data-lang-key="about_title">About <span>Me</span></h2>
+          <div class="about-grid">
+            <div class="about-text">
+              <h3 data-lang-key="about_philosophy">My Philosophy</h3>
+              <p data-lang-key="about_desc">As a Full Stack Developer with over 4 years of experience, I believe in crafting digital experiences that are not just functional, but emotionally engaging. I specialize in merging high-performance backend logic with stunning, interactive frontend designs.</p>
+              <div class="stats">
+                <div class="stat-item">
+                  <h4 class="counter" data-target="4">0</h4>
+                  <p data-lang-key="stat_years">Years Experience</p>
+                </div>
+                <div class="stat-item">
+                  <h4 class="counter" data-target="10">0</h4>
+                  <span>+</span>
+                  <p data-lang-key="stat_projects">Projects Completed</p>
+                </div>
+                <div class="stat-item">
+                  <h4 class="counter" data-target="10">0</h4>
+                  <span>+</span>
+                  <p data-lang-key="stat_clients">Happy Clients</p>
+                </div>
+              </div>
+            </div>
+            <div class="about-cards">
+              <div class="glass-card">
+                <i class='bx bx-laptop'></i>
+                <h4 data-lang-key="card_clean">Clean Code</h4>
+                <p data-lang-key="card_clean_desc">Writing scalable, maintainable, and efficient code.</p>
+              </div>
+              <div class="glass-card">
+                <i class='bx bx-paint'></i>
+                <h4 data-lang-key="card_design">Modern Design</h4>
+                <p data-lang-key="card_design_desc">Pixel-perfect, premium aesthetics.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Services Section -->
+      <section id="services" class="services">
+        <div class="container">
+          <h2 class="section-title" data-lang-key="services_title">My <span>Services</span></h2>
+          <div class="services-grid">
+            <!-- Service Cards -->
+            <div class="service-card">
+              <div class="icon-wrapper"><i class='bx bx-layout'></i></div>
+              <h3 data-lang-key="srv_frontend">Frontend Development</h3>
+              <p data-lang-key="srv_frontend_desc">Creating beautiful, responsive, and animated user interfaces using modern web technologies.</p>
+            </div>
+            <div class="service-card">
+              <div class="icon-wrapper"><i class='bx bx-server'></i></div>
+              <h3 data-lang-key="srv_backend">Backend Development</h3>
+              <p data-lang-key="srv_backend_desc">Building robust APIs, databases, and server-side logic to power complex applications.</p>
+            </div>
+            <div class="service-card">
+              <div class="icon-wrapper"><i class='bx bx-code-curly'></i></div>
+              <h3 data-lang-key="srv_fullstack">Full Stack Development</h3>
+              <p data-lang-key="srv_fullstack_desc">End-to-end development covering both client and server sides seamlessly.</p>
+            </div>
+            <div class="service-card">
+              <div class="icon-wrapper"><i class='bx bx-mobile-alt'></i></div>
+              <h3 data-lang-key="srv_responsive">Responsive Websites</h3>
+              <p data-lang-key="srv_responsive_desc">Ensuring your website looks and works perfectly on all devices and screen sizes.</p>
+            </div>
+            <div class="service-card">
+              <div class="icon-wrapper"><i class='bx bx-plug'></i></div>
+              <h3 data-lang-key="srv_api">API Integration</h3>
+              <p data-lang-key="srv_api_desc">Connecting third-party services and APIs to extend your application's capabilities.</p>
+            </div>
+            <div class="service-card">
+              <div class="icon-wrapper"><i class='bx bx-tachometer'></i></div>
+              <h3 data-lang-key="srv_perf">Performance Optimization</h3>
+              <p data-lang-key="srv_perf_desc">Speeding up your website for better SEO and user experience.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Skills Section -->
+      <section id="skills" class="skills">
+        <div class="container">
+          <h2 class="section-title" data-lang-key="skills_title">My <span>Skills</span></h2>
+          <div class="skills-wrapper">
+            <div class="skill-category">
+              <h3 data-lang-key="skills_frontend">Frontend</h3>
+              <div class="skills-list">
+                <div class="skill-item"><i class='bx bxl-html5'></i> <span>HTML5</span></div>
+                <div class="skill-item"><i class='bx bxl-css3'></i> <span>CSS3</span></div>
+                <div class="skill-item"><i class='bx bxl-javascript'></i> <span>JavaScript</span></div>
+                <div class="skill-item"><i class='bx bxl-typescript'></i> <span>TypeScript</span></div>
+                <div class="skill-item"><i class='bx bxl-react'></i> <span>React</span></div>
+                <div class="skill-item"><i class='bx bxl-tailwind-css'></i> <span>Tailwind CSS</span></div>
+              </div>
+            </div>
+            <div class="skill-category">
+              <h3 data-lang-key="skills_backend">Backend & DB</h3>
+              <div class="skills-list">
+                <div class="skill-item"><i class='bx bxl-nodejs'></i> <span>Node.js</span></div>
+                <div class="skill-item"><i class='bx bx-server'></i> <span>Express.js</span></div>
+                <div class="skill-item"><i class='bx bxl-php'></i> <span>PHP</span></div>
+                <div class="skill-item"><i class='bx bxl-dev-to'></i> <span>Laravel</span></div>
+                <div class="skill-item"><i class='bx bxs-data'></i> <span>MySQL</span></div>
+                <div class="skill-item"><i class='bx bxl-mongodb'></i> <span>MongoDB</span></div>
+              </div>
+            </div>
+            <div class="skill-category">
+              <h3 data-lang-key="skills_tools">Tools & Soft Skills</h3>
+              <div class="skills-list">
+                <div class="skill-item"><i class='bx bxl-git'></i> <span>Git & GitHub</span></div>
+                <div class="skill-item"><i class='bx bxl-figma'></i> <span>Figma</span></div>
+                <div class="skill-item"><i class='bx bx-wrench'></i> <span>VS Code</span></div>
+                <div class="skill-item"><i class='bx bx-brain'></i> <span data-lang-key="skill_problem">Problem Solving</span></div>
+                <div class="skill-item"><i class='bx bx-group'></i> <span data-lang-key="skill_teamwork">Teamwork</span></div>
+                <div class="skill-item"><i class='bx bx-time'></i> <span data-lang-key="skill_time">Time Management</span></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Projects Section -->
+      <section id="projects" class="projects">
+        <div class="container">
+          <h2 class="section-title" data-lang-key="projects_title">Featured <span>Projects</span></h2>
+          <div class="projects-grid">
+            <!-- Project 1 -->
+            <div class="project-card" data-tilt data-tilt-max="10" data-tilt-speed="400" data-tilt-glare data-tilt-max-glare="0.5">
+              <div class="project-img">
+                <div class="img-placeholder" style="background: linear-gradient(45deg, var(--primary), var(--secondary)); height: 200px; border-radius: 12px; display: flex; align-items: center; justify-content: center; color: white; font-size: 3rem;">
+                  <i class='bx bx-globe'></i>
+                </div>
+              </div>
+              <div class="project-info">
+                <h3 data-lang-key="proj1_title">E-Commerce Dashboard</h3>
+                <p data-lang-key="proj1_desc">A full-stack admin panel with real-time analytics, user management, and seamless payments integration.</p>
+                <div class="tags">
+                  <span>React</span>
+                  <span>Node.js</span>
+                  <span>MongoDB</span>
+                </div>
+                <div class="project-links">
+                  <a href="#" class="btn-icon"><i class='bx bx-link-external'></i> <span data-lang-key="proj_live">Live Demo</span></a>
+                  <a href="#" class="btn-icon"><i class='bx bxl-github'></i> GitHub</a>
+                </div>
+              </div>
+            </div>
+            <!-- Project 2 -->
+            <div class="project-card" data-tilt data-tilt-max="10" data-tilt-speed="400" data-tilt-glare data-tilt-max-glare="0.5">
+              <div class="project-img">
+                <div class="img-placeholder" style="background: linear-gradient(45deg, var(--bg-card), var(--primary)); height: 200px; border-radius: 12px; display: flex; align-items: center; justify-content: center; color: white; font-size: 3rem;">
+                  <i class='bx bx-mobile'></i>
+                </div>
+              </div>
+              <div class="project-info">
+                <h3 data-lang-key="proj2_title">SaaS Landing Page</h3>
+                <p data-lang-key="proj2_desc">High-converting, extremely fast, and animated landing page for a modern software product.</p>
+                <div class="tags">
+                  <span>HTML5</span>
+                  <span>CSS3</span>
+                  <span>GSAP</span>
+                </div>
+                <div class="project-links">
+                  <a href="#" class="btn-icon"><i class='bx bx-link-external'></i> <span data-lang-key="proj_live">Live Demo</span></a>
+                  <a href="#" class="btn-icon"><i class='bx bxl-github'></i> GitHub</a>
+                </div>
+              </div>
+            </div>
+            <!-- Project 3 -->
+            <div class="project-card" data-tilt data-tilt-max="10" data-tilt-speed="400" data-tilt-glare data-tilt-max-glare="0.5">
+              <div class="project-img">
+                <div class="img-placeholder" style="background: linear-gradient(45deg, #1f1f1f, var(--secondary)); height: 200px; border-radius: 12px; display: flex; align-items: center; justify-content: center; color: white; font-size: 3rem;">
+                  <i class='bx bx-book-open'></i>
+                </div>
+              </div>
+              <div class="project-info">
+                <h3 data-lang-key="proj3_title">Educational Platform</h3>
+                <p data-lang-key="proj3_desc">Interactive platform for students with video streaming, quizzes, and progress tracking.</p>
+                <div class="tags">
+                  <span>Next.js</span>
+                  <span>Tailwind</span>
+                  <span>Laravel</span>
+                </div>
+                <div class="project-links">
+                  <a href="#" class="btn-icon"><i class='bx bx-link-external'></i> <span data-lang-key="proj_live">Live Demo</span></a>
+                  <a href="#" class="btn-icon"><i class='bx bxl-github'></i> GitHub</a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Footer -->
+      <footer>
+        <div class="container">
+          <div class="footer-content">
+            <div class="logo">Sarah.</div>
+            <p data-lang-key="footer_text">Designed and built by Sarah El Banna.</p>
+            <div class="social-links">
+              <a href="#"><i class='bx bxl-github'></i></a>
+              <a href="#"><i class='bx bxl-linkedin'></i></a>
+              <a href="#"><i class='bx bxl-twitter'></i></a>
+              <a href="https://www.facebook.com/SaraSElbanna?locale=ar_AR" target="_blank"><i class='bx bxl-facebook'></i></a>
+            </div>
+          </div>
+          <div class="copyright" data-lang-key="footer_copy">
+            &copy; 2026 Sarah El Banna. All rights reserved.
+          </div>
+        </div>
+      </footer>
+    </main>
+
+    <!-- Floating Actions Container -->
+    <div class="floating-actions">
+      <!-- Chatbot Button -->
+      <button class="chatbot-btn" id="chatbot-toggle">
+        <div class="chatbot-btn-text">
+          <strong data-lang-key="chatbot_name">المساعد الذكي ✨</strong>
+          <span data-lang-key="chatbot_subtitle">كيف يمكنني مساعدتك؟</span>
+        </div>
+        <div class="chatbot-btn-icon">
+          <img src="/robot.png" alt="Robot" style="width: 100%; height: 100%; object-fit: cover; border-radius: 50%;">
+          <span class="notification-dot"></span>
+        </div>
+      </button>
+
+      <!-- WhatsApp Button -->
+      <a href="https://wa.me/201062124122" class="whatsapp-float" target="_blank" rel="noopener noreferrer">
+        <span class="whatsapp-text">تواصل معي</span>
+        <i class='bx bxl-whatsapp'></i>
+      </a>
+    </div>
+
+    <!-- Chatbot Window -->
+    <div class="chatbot-window" id="chatbot-window" dir="rtl">
+      <div class="chatbot-header">
+        <div class="chatbot-title" style="display: flex; align-items: center; gap: 8px;">
+          <img src="/robot.png" alt="Robot" style="width: 28px; height: 28px; object-fit: cover; border-radius: 50%;"> <span data-lang-key="chatbot_name">المساعد الذكي</span>
+        </div>
+        <button class="chatbot-close" id="chatbot-close"><i class='bx bx-x'></i></button>
+      </div>
+      <div class="chatbot-messages" id="chatbot-messages">
+        <div class="message bot-message" data-lang-key="chatbot_welcome">
+          مرحباً! أنا المساعد الذكي لـ Sarah. كيف يمكنني مساعدتك اليوم؟ اختر أحد الأسئلة الشائعة أدناه:
+        </div>
+      </div>
+      <div class="chatbot-faq" id="chatbot-faq">
+        <button class="faq-btn" data-lang-key="faq1_q" data-answer-en="I design and develop full websites (Frontend & Backend), along with performance optimization using the latest technologies." data-answer-ar="أقوم بتصميم وتطوير مواقع ويب متكاملة (Frontend &amp; Backend)، بالإضافة إلى تحسين الأداء وبرمجتها بأحدث التقنيات." data-answer="أقوم بتصميم وتطوير مواقع ويب متكاملة (Frontend &amp; Backend)، بالإضافة إلى تحسين الأداء وبرمجتها بأحدث التقنيات.">ما هي الخدمات التي تقدمينها؟</button>
+        <button class="faq-btn" data-lang-key="faq2_q" data-answer-en="I have over 4 years of experience in web development, with more than 10 completed projects and over 10 happy clients." data-answer-ar="لدي خبرة تزيد عن 4 سنوات في مجال تطوير الويب والبرمجيات، مع أكثر من 10 مشاريع مكتملة وأكثر من 10 عملاء سعداء." data-answer="لدي خبرة تزيد عن 4 سنوات في مجال تطوير الويب والبرمجيات، مع أكثر من 10 مشاريع مكتملة وأكثر من 10 عملاء سعداء.">كم عدد سنوات خبرتك؟</button>
+        <button class="faq-btn" data-lang-key="faq3_q" data-answer-en="You can contact me via WhatsApp using the button below directly." data-answer-ar="يمكنك التواصل معي عبر الواتساب من خلال الزر الموجود أدناه مباشرةً." data-answer="يمكنك التواصل معي عبر الواتساب من خلال الزر الموجود أدناه مباشرةً.">كيف يمكنني التواصل معك للعمل؟</button>
+      </div>
+    </div>
+
+    <script type="module" src="./src/main.js"></script>
+  </body>
+</html>
